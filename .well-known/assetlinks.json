@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.saltysid_create.tickknights",
+      "sha256_cert_fingerprints": [
+        "E5:27:4E:2E:EE:B0:06:E3:67:D7:90:45:B7:32:77:36:1C:82:68:5F:12:8E:85:67:D9:2D:B5:5C:F6:8E:3F:1F"
+      ]
+    }
+  }
+]
